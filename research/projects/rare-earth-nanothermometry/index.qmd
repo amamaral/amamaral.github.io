@@ -1,0 +1,27 @@
+---
+title: "Luminescent nanothermometry with rare-earth nanoparticles"
+description: "Rare-earth-doped nanomaterials as remote optical thermometers, and the measurement methods and instrumentation that make them quantitative."
+date: "2022-09-01"
+categories: [rare-earth photonics, instrumentation]
+status: active
+author: "Anderson M. Amaral"
+---
+
+::: {.callout-note appearance="simple"}
+Sample project (placeholder).
+:::
+
+## Overview
+
+Rare-earth-doped nanoparticles emit light whose spectral features depend on temperature,
+enabling non-contact thermometry at the micro- and nanoscale. This project studies the
+photophysics behind the response and builds the low-noise detection needed to turn it into a
+reliable measurement.
+
+## Goals
+
+- Calibrate luminescence-ratio thermometry across relevant temperature ranges.
+- Reduce measurement uncertainty with matched optical detection and signal processing.
+- Apply the method in microfluidic and biological contexts.
+
+**Funding:** *placeholder* · **Collaborators:** *placeholder*

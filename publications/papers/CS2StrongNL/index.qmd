@@ -1,0 +1,37 @@
+---
+title: "Influence of strong light beams on the nonlinear refraction and absorption coefficients of transparent materials"
+author:
+  - "Georges Boudebs"
+  - "Hongzhen Wang"
+  - "Christophe Cassagne"
+  - "Mihaela Chis"
+  - "Anderson M. Amaral"
+  - "Cid B. de Araújo"
+date: "2019-12-01"
+categories: ["nonlinear optics", "nonlinear scattering"]
+description: "J. Opt. Soc. Am. B 36, 3411–3416 (2019)"
+image: "thumbnail.jpg"
+doi: "10.1364/JOSAB.36.003411"
+venue: "J. Opt. Soc. Am. B"
+featured: false
+---
+
+<div class="paper-header">
+<p class="paper-authors">Georges Boudebs, Hongzhen Wang, Christophe Cassagne, Mihaela Chis, Anderson M. Amaral, and Cid B. de Araújo</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1364/JOSAB.36.003411" target="_blank" rel="noopener">10.1364/JOSAB.36.003411</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1364/JOSAB.36.003411" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+We explore the effective nonlinear (NL) optical response of transparent materials illuminated by strong light beams. Two different setups were used to study the influence of the numerical aperture (NA) corresponding to the collecting lens on the measured coefficients in the open- and closed-aperture Z-scan transmittance. For that, we have reproduced experiments in CS_2 at 532 nm in the picosecond regime using the D4σ-Z-scan method. It is found that measurements of high-order NL coefficients are not possible after a limit defined by the self-focusing of light inside the cell, and that stimulated light scattering is not significant to explain alone the saturation behavior that occurs in the NL refraction measurements. Indications are given for future Z-scan-based experiments that may clarify the boundary conditions to be respected for the measurement.
+
+:::
+:::

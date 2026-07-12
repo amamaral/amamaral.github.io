@@ -1,0 +1,158 @@
+/*-- scss:defaults --*/
+// Brand tokens — Optics teal → indigo. Change these to retune the whole site.
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+$brand-teal:   #0E4D64;
+$brand-indigo: #6C4AB6;
+$brand-muted:  #5B6470;
+
+// Typography
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$headings-font-weight: 700;
+
+// Bootstrap/Quarto theme variables driven by the tokens
+$primary:    $brand-teal;
+$link-color: $brand-teal;
+
+/*-- scss:rules --*/
+:root { --brand-accent: #{$brand-indigo}; --brand-teal: #{$brand-teal}; --brand-muted: #{$brand-muted}; }
+
+h1, h2, h3 { letter-spacing: -0.015em; }
+
+a { text-decoration: none; }
+a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--brand-accent); }
+
+// Navbar — force identical metrics in both light/dark bases (cosmo 0.5rem vs darkly 1rem)
+.navbar { --bs-navbar-padding-y: 0.6rem; min-height: 58px; border-bottom: 3px solid var(--brand-accent); }
+.navbar-brand { font-weight: 800; letter-spacing: -0.02em; }
+.navbar-brand > img, .navbar-logo { height: 30px; width: auto; }
+
+// Hero with a subtle optics-inspired animated "aurora" background
+.hero { position: relative; padding: 3.5rem 0 2.5rem; overflow: hidden; isolation: isolate; }
+.hero h1 { font-weight: 800; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: .5rem; }
+.hero .lead { color: var(--brand-muted); font-size: 1.18rem; max-width: 46rem; }
+.hero .btn { margin-top: .35rem; }
+// Soft blobs are baked into the gradients (transparent stops) — NO filter:blur and NO conic
+// rotation, which were the flicker/repaint sources. Only GPU-composited transforms animate.
+.hero-aurora { position: absolute; inset: -10% -6%; z-index: -1; pointer-events: none; overflow: hidden; }
+.hero-aurora::before, .hero-aurora::after {
+  content: ""; position: absolute; inset: -25%;
+  will-change: transform; transform: translateZ(0); backface-visibility: hidden; }
+.hero-aurora::before {
+  background:
+    radial-gradient(38% 46% at 20% 32%, rgba(14,77,100,.38), transparent 72%),
+    radial-gradient(34% 44% at 80% 26%, rgba(108,74,182,.36), transparent 72%),
+    radial-gradient(30% 40% at 55% 88%, rgba(30,120,150,.26), transparent 74%);
+  animation: heroDrift 32s ease-in-out infinite alternate; }
+.hero-aurora::after {
+  background:
+    radial-gradient(40% 50% at 66% 60%, rgba(108,74,182,.22), transparent 74%),
+    radial-gradient(30% 38% at 30% 70%, rgba(14,77,100,.20), transparent 74%);
+  animation: heroDrift2 44s ease-in-out infinite alternate; }
+@keyframes heroDrift  { from { transform: translate3d(-3%, -2%, 0); } to { transform: translate3d(3%, 3%, 0); } }
+@keyframes heroDrift2 { from { transform: translate3d(2%, 1%, 0); }  to { transform: translate3d(-3%, -2%, 0); } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-aurora::before, .hero-aurora::after { animation: none; } }
+
+// Accent gradient rule under section headings
+.gradient-rule { height: 4px; width: 84px; border-radius: 4px;
+  background: linear-gradient(90deg, #{$brand-teal}, #{$brand-indigo}); margin: .25rem 0 1.25rem; }
+
+// Research-interest tiles — gradient top accent + hover lift
+.tile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.1rem; margin: 1.25rem 0 2rem; }
+.tile { position: relative; border: 1px solid rgba(127,127,127,.22); border-radius: 14px;
+  padding: 1.3rem 1.3rem 1.35rem; overflow: hidden; background: rgba(127,127,127,.025);
+  transition: border-color .15s, transform .15s, box-shadow .15s; }
+.tile::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px;
+  background: linear-gradient(90deg, #{$brand-teal}, #{$brand-indigo}); }
+.tile:hover { border-color: var(--brand-accent); transform: translateY(-3px); box-shadow: 0 10px 26px rgba(14,77,100,.12); }
+.tile h3 { margin-top: .1rem; font-size: 1.1rem; }
+.tile .accent { color: var(--brand-accent); font-weight: 600; font-size: .9rem; }
+.tile-icon { width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center;
+  color: #fff; font-size: 1.5rem; margin-bottom: .9rem;
+  background: linear-gradient(135deg, #{$brand-teal}, #{$brand-indigo});
+  box-shadow: 0 6px 16px rgba(14,77,100,.28); }
+
+// CV entries
+.cv-entry { display: grid; grid-template-columns: 9rem 1fr; gap: .25rem 1.25rem; padding: .8rem 0; border-top: 1px solid rgba(127,127,127,.18); }
+.cv-entry .period { color: var(--brand-muted); font-variant-numeric: tabular-nums; font-weight: 600; }
+.cv-entry .title { font-weight: 700; }
+@media (max-width: 600px) { .cv-entry { grid-template-columns: 1fr; } .tile-grid { grid-template-columns: 1fr; } }
+
+// Teaching course listings — thumbnails (mostly logos) sit to the LEFT of the text and should
+// be shown whole rather than cropped (Quarto's default listing uses object-fit: cover). Scoped to
+// the teaching listings so blog thumbnails keep their cover crop.
+#listing-featured-courses .thumbnail img, #listing-past-courses .thumbnail img {
+  object-fit: contain !important;
+  background: #f5f6f8;
+  border-radius: 8px;
+  padding: .35rem;
+}
+#listing-featured-courses .quarto-post, #listing-past-courses .quarto-post { align-items: center; gap: 1.4em; }
+#listing-featured-courses .thumbnail, #listing-past-courses .thumbnail { flex-basis: 200px; }
+
+// Social links (About) — academicons glyph + full name, each the whole link.
+// Pandoc wraps the markdown links in a <p>, so the flex row lives on that <p>.
+.social-links { margin: .4rem 0 1.1rem; font-size: 1.03rem; }
+.social-links p { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; margin: 0; }
+.social-links a { display: inline-flex; align-items: center; gap: .5rem; }
+.social-links .ai { font-size: 1.3rem; color: var(--brand-accent); width: 1.3rem; text-align: center; }
+
+// Email — assembled client-side (assets/email-obf.html). The fallback text is muted; once JS
+// swaps in the mailto link it takes the normal link colour.
+.email-link { color: var(--brand-muted); font-style: italic; }
+.email-addr { font-style: normal; }
+
+// Publication cards — show the FULL graphical abstract (contain, no crop) + one-line date
+// The <p.card-img-top> wrapper sets the height; the img fills it (object-fit: contain),
+// so the image never overflows into the card body.
+.quarto-grid-item .card-img-top { height: 175px; margin: 0; overflow: hidden; }
+.quarto-grid-item .card-img-top > img, .quarto-grid-item img.thumbnail-image {
+  display: block !important; width: 100%; height: 100% !important; object-fit: contain !important;
+  padding: .5rem; background: #f5f6f8; border-bottom: 1px solid rgba(127,127,127,.15); }
+.quarto-grid-item { border-radius: 12px; overflow: hidden; }
+.quarto-grid-item .card-title { font-size: 1rem; line-height: 1.3; }
+.quarto-grid-item .listing-date, .listing-date {
+  white-space: nowrap; color: var(--brand-muted); font-variant-numeric: tabular-nums; }
+// Authors + date sit just below the venue line (Quarto stretches this with flex-grow:10 and
+// bottom-aligns it, opening a big gap). Equal-height card slack now falls after the authors.
+.quarto-grid-item .card-attribution { flex-grow: 0 !important; margin-top: .45rem !important; }
+// Grid cards size to their content — no stretched blank space below the year (rows top-align).
+.quarto-listing-container-grid .list.grid { align-items: start; }
+.quarto-grid-item.card { height: auto; }
+
+// Individual paper page (Optica-style): compact custom header (Quarto's sparse vertical
+// author/published/DOI meta is hidden), publisher button near the top, graphical abstract
+// in a side column, abstract in the main column.
+// Only paper pages currently carry author+date front matter, so hiding the default sparse
+// vertical meta here is effectively scoped to them (revisit when blog posts arrive in Phase 3).
+#title-block-header .quarto-title-meta { display: none !important; }
+.paper-header { margin: .1rem 0 1.4rem; }
+.paper-authors { font-weight: 500; line-height: 1.5; margin-bottom: .5rem; }
+.paper-doi { font-size: .9rem; color: var(--brand-muted); margin-bottom: 1rem; }
+.paper-doi a { color: inherit; text-decoration: underline; text-decoration-color: rgba(127,127,127,.4); }
+.paper-cta { display: inline-flex; align-items: center; gap: .4rem; margin: 0 0 .5rem; font-weight: 600; }
+// Column split is provided by Quarto's native .grid / .g-col-* here.
+.paper-layout { align-items: start; column-gap: 2rem; }
+.paper-aside { position: sticky; top: 5rem; }
+.paper-figure-img { width: 100%; height: auto; border: 1px solid rgba(127,127,127,.2);
+  border-radius: 10px; padding: .5rem; background: #ffffff; }
+.paper-figcaption { font-size: .8rem; color: var(--brand-muted); margin-top: .45rem; text-align: center; }
+.paper-main { min-width: 0; }
+.paper-main h2 { margin-top: 0; font-size: 1.25rem; }
+.paper-main p { text-align: justify; hyphens: auto; }
+@media (max-width: 760px) {
+  .paper-layout { grid-template-columns: 1fr; }
+  .paper-aside { position: static; max-width: 340px; margin: 0 auto 1rem; }
+}
+
+// Featured publications on the home page — large, contained figures + compact text.
+// (Quarto renders the container as #listing-featured-pubs, not #featured-pubs.)
+#listing-featured-pubs .card-img-top { height: 330px; }
+#listing-featured-pubs .card-img-top > img, #listing-featured-pubs img.thumbnail-image { padding: .35rem; }
+#listing-featured-pubs .card-body { padding: .7rem .8rem .8rem; }
+#listing-featured-pubs .card-title { font-size: .88rem; line-height: 1.25; margin-bottom: .15rem; }
+#listing-featured-pubs .listing-description { font-size: .78rem; color: var(--brand-muted); margin-top: .1rem; }
+#listing-featured-pubs .card-attribution { font-size: .78rem; }
+#listing-featured-pubs .listing-date { font-size: .78rem; color: var(--brand-muted); }
+#listing-featured-pubs .card-attribution.end .listing-date { display: block; text-align: right; }

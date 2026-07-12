@@ -1,0 +1,24 @@
+---
+title: "Blog"
+subtitle: "Notes on optics, instrumentation, electronics, and scientific Python."
+aliases:
+  - /blog.html
+listing:
+  id: blog-posts
+  contents: posts
+  type: default
+  sort: "date desc"
+  sort-ui: [date, title]
+  filter-ui: true
+  categories: true
+  feed:
+    title: "Anderson M. Amaral — Blog"
+  fields: [image, date, title, description, categories, reading-time]
+  date-format: "MMM YYYY"
+page-layout: article
+toc: false
+---
+
+Occasional write-ups from the lab — coordinate transforms and beam analysis, low-noise
+photodetection and filtering, Arduino instrumentation, and Python for experimental data.
+Longer tutorials come in parts; some posts are runnable Jupyter notebooks.

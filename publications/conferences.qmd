@@ -1,0 +1,25 @@
+---
+title: "Conference papers"
+aliases:
+  - /conference_papers.html
+page-layout: full
+toc: false
+listing:
+  id: conferences
+  contents: conferences/*/index.qmd
+  type: grid
+  sort: "date desc"
+  date-format: "YYYY"
+  categories: true
+  fields: [image, title, author, date, description, categories]
+  grid-columns: 2
+  image-height: "175px"
+  page-size: 60
+  feed: false
+---
+
+Conference proceedings and presentations.
+**View:** [Journal papers](index.qmd)
+
+::: {#conferences}
+:::

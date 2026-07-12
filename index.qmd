@@ -1,0 +1,48 @@
+---
+pagetitle: "Anderson M. Amaral — Physicist (UFPE)"
+page-layout: full
+toc: false
+listing:
+  id: featured-pubs
+  contents: publications/papers/*/index.qmd
+  include:
+    featured: true
+  type: grid
+  sort: "date desc"
+  date-format: "YYYY"
+  fields: [image, title, description, date]
+  grid-columns: 2
+  image-height: "210px"
+  feed: false
+---
+
+<section class="hero">
+<div class="hero-aurora" aria-hidden="true"></div>
+<h1>Anderson M. Amaral</h1>
+<p class="lead">Physicist at <a href="https://www.ufpe.br">UFPE</a> working on <strong>nonlinear &amp; quantum optics</strong>, <strong>structured light</strong>, and <strong>nanophotonics</strong> — from optical vortices and light–matter interaction to instrumentation and methods for the optics lab.</p>
+<p><a class="btn btn-primary" href="about.html">About &amp; CV</a> <a class="btn btn-outline-secondary" href="https://scholar.google.com.br/citations?hl=pt-BR&amp;user=eEP-tGAAAAAJ">Google Scholar</a></p>
+</section>
+
+## Research interests
+
+<div class="gradient-rule"></div>
+
+<div class="tile-grid">
+<div class="tile"><div class="tile-icon"><i class="bi bi-hurricane"></i></div><h3>Structured light &amp; optical vortices</h3><p class="accent">Orbital angular momentum · topological charge</p><p>Characterizing and shaping light beams that carry orbital angular momentum, including vortices with non-cylindrical symmetry.</p></div>
+<div class="tile"><div class="tile-icon"><i class="bi bi-soundwave"></i></div><h3>Nonlinear optics</h3><p class="accent">Light controlling light</p><p>Nonlinear refraction, absorption, and scattering in turbid and resonant media — and single-shot methods to characterize them.</p></div>
+<div class="tile"><div class="tile-icon"><i class="bi bi-gem"></i></div><h3>Nanophotonics &amp; plasmonics</h3><p class="accent">Light at metallic &amp; rare-earth nanostructures</p><p>Plasmon-enhanced processes and luminescent rare-earth nanomaterials for sensing and nanothermometry.</p></div>
+</div>
+
+## Featured publications
+
+<div class="gradient-rule"></div>
+
+::: {#featured-pubs}
+:::
+
+[All publications →](publications/index.qmd)
+
+::: {.callout-note appearance="simple"}
+This site is being rebuilt with Quarto. Research projects, teaching materials, blog posts,
+and interactive applets are being migrated in — see [`migration.md`](migration.md) for progress.
+:::

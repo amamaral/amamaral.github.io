@@ -1,0 +1,12 @@
+# Contact + identity data (referenced with {{< var ... >}}). Single source of truth.
+# NOTE: the email address is deliberately NOT stored here (not even split into parts —
+# adjacent user/domain keys are trivially reassembled by a scraper). It lives only as an
+# XOR-masked, base64-wrapped blob in assets/email-obf.html and is assembled in the browser.
+institution: "Departamento de Física, Universidade Federal de Pernambuco (UFPE)"
+address: "R. Prof. Moraes Rego, 1235 — 50670-901, Cidade Universitária, Recife — PE, Brazil"
+
+orcid: "0000-0001-5706-9744"
+orcid_url: "https://orcid.org/0000-0001-5706-9744"
+scholar: "https://scholar.google.com.br/citations?hl=pt-BR&user=eEP-tGAAAAAJ"
+researchgate: "https://www.researchgate.net/profile/Anderson_Amaral"
+lattes: "http://lattes.cnpq.br/1832322110328811"

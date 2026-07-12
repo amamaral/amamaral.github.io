@@ -1,0 +1,33 @@
+---
+title: "Microcontroller-based magnetometer using a single nitrogen-vacancy defect in a nanodiamond"
+author:
+  - "E. D. C. Sánchez"
+  - "A. R. Pessoa"
+  - "A. M. Amaral"
+  - "L. de S. Menezes"
+date: "2020-01-01"
+categories: ["rare-earth photonics", "instrumentation"]
+description: "AIP Advances 10, 025323 (2020)"
+image: "thumbnail.jpg"
+venue: "AIP Advances"
+featured: false
+---
+
+<div class="paper-header">
+<p class="paper-authors">E. D. C. Sánchez, A. R. Pessoa, A. M. Amaral, and L. de S. Menezes</p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1063/1.5139115" target="_blank" rel="noopener">View source <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+The measurement of magnetic properties of various physical systems with nanometric spatial resolution raises in-terest in areas as materials science, biotechnology and information storage and processing. In the present work amicrocontroller-based magnetometer was built using a single nitrogen-vacancy defect in a nanodiamond. The imple-mented nanomagnetometry method is simple and relies on the frequency modulation of the nitrogen-vacancy defectelectron spin resonance using square pulses of an externally applied magnetic field and employs a single microwavesource. The developed system has a reasonable sensitivity of 4$μ$T/√Hz and is able to measure magnetic field varia-tions in time around 4 mT/s. This system was used for nanoimaging the inhomogeneous spatial magnetic field profileof a magnetized steel microwire, and a spatial magnetic field gradient of 13$μ$T/ 63 nm was measured. Besides itsusefulness for nanoscale imaging of magnetic fields, the present work can be of interest in the development of compactnanodiamond based magnetometers.
+
+:::
+:::

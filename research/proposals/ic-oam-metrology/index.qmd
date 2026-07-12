@@ -1,0 +1,26 @@
+---
+title: "Undergraduate research (IC): measuring the orbital angular momentum of light"
+description: "Build an optical setup to generate and characterize vortex beams, and quantify their OAM content. Level: undergraduate (IC). Prerequisites: basic optics and Python. Status: open."
+date: "2024-02-01"
+categories: [structured light, instrumentation]
+level: "IC"
+status: open
+author: "Anderson M. Amaral"
+---
+
+::: {.callout-note appearance="simple"}
+Sample opening (placeholder).
+:::
+
+**Level:** Undergraduate research (Iniciação Científica) · **Status:** Open
+
+**Prerequisites:** introductory optics; basic Python for data analysis (see the
+[Python for experimental sciences](/blog/posts/python-for-experimental-sciences-1/) posts).
+
+## What you'll do
+
+Assemble a spatial-light-modulator setup to create optical vortices, image the resulting beams,
+and implement a simple numerical pipeline to estimate their orbital angular momentum. A good first
+project for getting hands-on with experimental optics and scientific programming.
+
+To apply, e-mail your CV and a short note on your interests — see [Contact](../../about.qmd#contact).

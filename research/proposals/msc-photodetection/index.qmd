@@ -1,0 +1,27 @@
+---
+title: "MSc: low-noise photodetection for optical measurements"
+description: "Design and characterize transimpedance-amplifier photodetection with an eye on noise, bandwidth and sensitivity, applied to a real optical experiment. Level: MSc. Status: open."
+date: "2024-02-01"
+categories: [instrumentation, noise]
+level: "MSc"
+status: open
+author: "Anderson M. Amaral"
+---
+
+::: {.callout-note appearance="simple"}
+Sample opening (placeholder).
+:::
+
+**Level:** Master's (MSc) · **Status:** Open
+
+**Prerequisites:** electronics fundamentals; interest in instrumentation. Familiarity with the
+[transimpedance amplifier](/blog/posts/transimpedance-amplifiers/) and
+[noise](/blog/posts/noise-in-some-circuits/) posts is a plus.
+
+## What you'll do
+
+Develop a low-noise photodetection chain (photodiode + transimpedance amplifier + filtering),
+model its noise and bandwidth trade-offs, and deploy it in an ongoing optics experiment. Strong
+fit for someone who likes building instruments and understanding them quantitatively.
+
+To apply, e-mail your CV and interests — see [Contact](../../about.qmd#contact).

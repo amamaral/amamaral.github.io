@@ -1,0 +1,8 @@
+# Python dependencies for the site build.
+# Install with:  python3 -m pip install -r requirements.txt
+pyzotero>=1.6          # Phase 2 — Zotero sync (tools/sync_zotero.py); degrades to a no-op if absent
+bibtexparser>=1.4      # Phase 2 — BibTeX bootstrap fallback
+jupyter>=1.0           # Phase 3 — required for Quarto to render the .ipynb blog posts (no kernel is
+                       #           started; execute is disabled — Quarto only reads the saved outputs)
+# The Phase 3 taxonomy validator (tools/validate_taxonomy.py) is intentionally dependency-free
+# (no PyYAML) so it runs under whichever interpreter Quarto invokes for pre-render hooks.

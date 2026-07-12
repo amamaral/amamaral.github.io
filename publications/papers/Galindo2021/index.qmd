@@ -1,0 +1,35 @@
+---
+title: "Influence of the surrounding medium on the luminescence-based thermometric properties of single Yb3+/Er3+ codoped yttria nanocrystals"
+author:
+  - "Jefferson Augusto Oliveira Galindo"
+  - "Allison Rodrigo Pessoa"
+  - "Anderson Monteiro Amaral"
+  - "Leonardo de Souza Menezes"
+date: "2021-01-01"
+categories: ["rare-earth photonics"]
+description: "Nanoscale Advances 3, 6231–6241 (2021)"
+image: "thumbnail.jpg"
+doi: "10.1039/d1na00466b"
+venue: "Nanoscale Advances"
+featured: false
+---
+
+<div class="paper-header">
+<p class="paper-authors">Jefferson Augusto Oliveira Galindo, Allison Rodrigo Pessoa, Anderson Monteiro Amaral, and Leonardo de Souza Menezes</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1039/d1na00466b" target="_blank" rel="noopener">10.1039/d1na00466b</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1039/d1na00466b" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+While temperature measurements with nanometric spatial resolution can provide valuable information in several fields, most of the current literature using rare-earth based nanothermometers report ensemble-averaged data. Neglecting individual characteristics of each nanocrystal (NC) may lead to important inaccuracies in the temperature measurements. In this work, individual Yb3+/Er3+ codoped yttria NCs are characterized as nanothermometers when embedded in different environments (air, water and ethylene glycol) using the same 5 NCs in all measurements, applying the luminescence intensity ratio technique. The obtained results show that the nanothermometric behavior of each NC in water is equivalent to that in air, up to an overall brightness reduction related to a decrease in collected light. Also, it was observed that the thermometric parameters from each NC can be much more precisely determined than those from the "ensemble" equivalent to the set of 5 single NCs. The "ensemble" parameters have increased uncertainties mainly due to NC size-related variations, which we associate to differences in the surface/volume ratio. Besides the reduced parameter uncertainty, it was also noticed that the single-NC thermometric parameters are directly correlated to the NC brightness, with a dependence that is consistent with the expected variation in the surface/volume ratio. The relevance of surface effects also became evident when the NCs were embedded in ethylene glycol, for which a molecular vibrational mode can resonantly interact with the Er3+ ions electronic excited states used in the present experiments. The methods discussed herein are suitable for contactless on-site calibration of the NCs thermometric response. Therefore, this work can also be useful in the development of measurement and calibration protocols for several lanthanide-based nanothermometric systems.
+
+:::
+:::

@@ -1,0 +1,25 @@
+# Normalize all text files to LF in the repository; auto-detect binary content.
+* text=auto eol=lf
+
+# Explicit binary types (prevents any EOL/whitespace munging or diff noise).
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.bmp   binary
+*.webp  binary
+*.pdf   binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.eot   binary
+*.otf   binary
+*.xlsx  binary
+*.xls   binary
+*.zip   binary
+*.gz    binary
+*.gdw   binary
+
+# Jupyter notebooks: text, but pinned to LF.
+*.ipynb text eol=lf

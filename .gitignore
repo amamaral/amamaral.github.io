@@ -222,3 +222,17 @@ TSWLatexianTemp*
 
 # expex forward references with \gathertags
 *-tags.tex
+
+## Quarto / web build (added during modernization — see migration.md)
+/_site/
+/.quarto/
+*.quarto_ipynb
+.ipynb_checkpoints/
+# NOTE: _freeze/ is intentionally COMMITTED (pre-executed notebook outputs) — do not ignore it.
+
+## Node (only if a bundled applet is ever added)
+node_modules/
+
+## Python build venv (local tooling for the Zotero sync)
+.venv/
+__pycache__/

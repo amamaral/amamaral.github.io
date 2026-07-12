@@ -1,0 +1,121 @@
+project:
+  type: website
+  output-dir: _site
+  # Refresh publications from the local Zotero on every render *when Zotero is running*;
+  # otherwise a no-op that keeps the committed stubs (safe on CI / without Zotero).
+  pre-render:
+    - tools/sync_zotero.py
+    - tools/validate_taxonomy.py
+  # During migration we render only the new Quarto sources and grow this list
+  # phase by phase. Once the legacy files are removed (Phase 4/6) this can become
+  # the default (render everything).
+  # Strip internal-only files (e.g. migration.md) from the output — see the hook.
+  post-render:
+    - tools/postrender.py
+  render:
+    - index.qmd
+    - about.qmd
+    - useful.qmd
+    - 404.qmd
+    - publications/*.qmd
+    - publications/papers/*/index.qmd
+    - publications/conferences/*/index.qmd
+    - blog/index.qmd
+    - blog/posts/*/index.qmd
+    - blog/posts/*/index.ipynb
+    - teaching/index.qmd
+    - teaching/*/index.qmd
+    - research/index.qmd
+    - research/projects/*/index.qmd
+    - research/proposals/*/index.qmd
+    - applets/*.qmd
+  resources:
+    # Shared blog figures, referenced root-relative as /blog/assets/…
+    - blog/assets
+    # Bundled applets: the iframe entry page + its built output only. Single-level globs so the
+    # traversal never descends into node_modules/*/dist (src/ and node_modules stay out of _site).
+    - "applets/*/index.html"
+    - "applets/*/dist/**"
+    # Teaching is mostly archived static content: pre-built slide decks (.html) + their images.
+    # reveal.js itself is NOT vendored — the decks load reveal 3.4.1 from a pinned jsDelivr CDN.
+    # Copy the static asset types explicitly so the rendered index.qmd sources (and _metadata.yml /
+    # scss theme sources) are NOT published.
+    - "teaching/**/*.html"
+    - "teaching/**/*.png"
+    - "teaching/**/*.jpg"
+    - "teaching/**/*.jpeg"
+    - "teaching/**/*.gif"
+    - "teaching/**/*.svg"
+    - "teaching/**/*.bmp"
+    - "teaching/**/*.webp"
+    - "teaching/**/*.pdf"
+    - "teaching/**/*.css"
+    - "teaching/**/*.woff"
+    - "teaching/**/*.woff2"
+    - "teaching/**/*.ttf"
+    - "teaching/**/*.otf"
+    - "teaching/**/*.ino"
+    - "teaching/**/*.fzz"
+
+website:
+  title: "Anderson M. Amaral"
+  description: "Physicist — nonlinear & quantum optics, structured light, nanophotonics (UFPE)"
+  site-url: "https://amamaral.github.io"
+  favicon: assets/ama-monogram.svg
+  search:
+    location: navbar
+    type: textbox
+  navbar:
+    logo: assets/ama-monogram.svg
+    logo-alt: "AMA"
+    title: false
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research/index.qmd
+        text: Research
+      - text: Publications
+        menu:
+          - href: publications/index.qmd
+            text: "Journal papers"
+          - href: publications/conferences.qmd
+            text: "Conference papers"
+      - href: blog/index.qmd
+        text: Blog
+      - href: teaching/index.qmd
+        text: Teaching
+      - href: applets/index.qmd
+        text: Applets
+      - href: about.qmd
+        text: About
+      - href: useful.qmd
+        text: Useful
+    tools:
+      - icon: mortarboard
+        text: Google Scholar
+        href: "https://scholar.google.com.br/citations?hl=pt-BR&user=eEP-tGAAAAAJ"
+      - icon: person-badge
+        text: ORCID
+        href: "https://orcid.org/0000-0001-5706-9744"
+  page-footer:
+    border: true
+    left: "© 2016–2026 Anderson M. Amaral"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, brand.scss]
+      dark: [cosmo, brand.scss, brand-dark.scss]
+    # Adaptive syntax highlighting: `github` is a light/dark PAIR (github-light.theme +
+    # github-dark.theme), so Quarto auto-picks github-dark for the dark theme (whose compiled
+    # $body-bg is dark). NOTE: highlight-style takes a single value — a {light,dark} map silently
+    # disables token colouring. The code-panel background itself is fixed by cosmo and is darkened
+    # in brand-dark.scss.
+    highlight-style: github
+    lang: en
+    toc: false
+    include-in-header: assets/head-extra.html
+    include-after-body: assets/email-obf.html
+    grid:
+      body-width: 900px

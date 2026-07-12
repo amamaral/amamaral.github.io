@@ -1,0 +1,25 @@
+---
+title: "Applets"
+subtitle: "Small interactive tools for optics and electronics — no install, they run in the browser."
+listing:
+  id: applet-gallery
+  contents:
+    - rc-filter-cutoff.qmd
+    - gaussian-beam.qmd
+    - minimos-locais-oscilador.qmd
+  type: grid
+  grid-columns: 3
+  fields: [title, description, categories]
+  sort: false
+page-layout: full
+toc: false
+---
+
+::: {.callout-note appearance="simple"}
+**Mockup / placeholder.** Two working sample calculators are included to show the format;
+this gallery is a scaffold to be expanded (circuit tools, beam/optics calculators, crystal
+viewers, …).
+:::
+
+::: {#applet-gallery}
+:::

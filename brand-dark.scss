@@ -1,0 +1,83 @@
+/*-- scss:defaults --*/
+// Dark mode uses the SAME cosmo base as light — this file overrides ONLY colors, so the
+// geometry (spacing, sizes, radii, type scale) is identical between light and dark.
+
+$body-bg:            #12151b;
+$body-color:         #dfe3e8;
+$emphasis-color:     #ffffff;
+$secondary-color:    rgba(223, 227, 232, .72);
+
+$border-color:       rgba(255, 255, 255, .13);
+
+$card-bg:            #1a1e26;
+$card-cap-bg:        #1a1e26;
+$card-border-color:  rgba(255, 255, 255, .10);
+
+$input-bg:                 #1a1e26;
+$input-disabled-bg:        #12151b;
+$input-color:              #dfe3e8;
+$input-border-color:       rgba(255, 255, 255, .16);
+$input-placeholder-color:  rgba(223, 227, 232, .5);
+
+// Listing sort/filter controls: the addon that holds the sort/search glyph inherited a light
+// background with near-white text (invisible). Match it to the dark input + a muted glyph, and
+// rebuild the <select> caret in a light colour so it shows on the dark control.
+$input-group-addon-bg:          #1a1e26;
+$input-group-addon-color:       #9aa4b2;
+$input-group-addon-border-color: rgba(255, 255, 255, .16);
+$form-select-indicator-color:   #9aa4b2;
+
+$dropdown-bg:               #1a1e26;
+$dropdown-color:            #dfe3e8;
+$dropdown-link-color:       #dfe3e8;
+$dropdown-link-hover-color: #ffffff;
+$dropdown-link-hover-bg:    rgba(255, 255, 255, .07);
+$dropdown-border-color:     rgba(255, 255, 255, .12);
+
+$table-color:        #dfe3e8;
+$table-border-color: rgba(255, 255, 255, .12);
+
+$code-color:         #d6a8ee;
+$hr-color:           rgba(255, 255, 255, .15);
+
+/*-- scss:rules --*/
+// Lighter muted / de-emphasised text (leads, dates, CV periods, .text-muted)
+.hero .lead, .lead, .cv-entry .period,
+.quarto-grid-item .listing-date, .listing-date,
+.listing-subtitle, .text-muted, .quarto-listing .listing-author, .email-link {
+  color: #9aa4b2 !important;
+}
+// Lighter, readable links + accents
+a { color: #63c7dd; }
+a:hover { text-decoration-color: #b7a5e6; }
+.tile .accent { color: #b7a5e6; }
+.social-links .ai { color: #b7a5e6; }
+.navbar { border-bottom-color: #b7a5e6; }
+
+// Outline buttons (hero "Google Scholar") — readable on dark
+.btn-outline-secondary { color: #cbd2da; border-color: #7a828c; }
+.btn-outline-secondary:hover, .btn-outline-secondary:focus {
+  color: #12151b; background-color: #cbd2da; border-color: #cbd2da; }
+
+// Tiles + card thumbnails on dark
+.tile { border-color: rgba(255, 255, 255, .15); background: rgba(255, 255, 255, .02); }
+.tile:hover { box-shadow: 0 10px 26px rgba(0, 0, 0, .45); }
+.quarto-grid-item .card-img-top, .quarto-grid-item img.thumbnail-image, .quarto-grid-item .card img,
+#listing-featured-pubs img.thumbnail-image {
+  background: #11151c; border-bottom-color: rgba(255, 255, 255, .08); }
+// Keep the paper's graphical abstract on a light card even in dark mode (figures read better)
+.paper-figure-img { border-color: rgba(255, 255, 255, .18); }
+
+// Code blocks: cosmo compiles `div.sourceCode { background: rgba(233,236,239,.65) }` into the
+// dark bundle too, so code sat on a washed-out light panel. Darken the panel (github-dark tokens
+// from highlight-style then read correctly on it). Covers both .qmd and notebook code cells.
+div.sourceCode, pre.sourceCode, pre > code.sourceCode {
+  background-color: #0f141b !important;
+  border-color: rgba(255, 255, 255, .09) !important;
+}
+// Inline code and non-highlighted <pre> (e.g. notebook stream/stdout) on dark
+:not(pre) > code:not(.sourceCode) { background-color: rgba(255, 255, 255, .06); }
+.cell-output pre, pre:not(.sourceCode) { background-color: #0f141b; color: #cfd6de; }
+
+// Aurora reads a bit stronger on dark
+.hero-aurora::before, .hero-aurora::after { filter: saturate(1.25) brightness(1.1); }

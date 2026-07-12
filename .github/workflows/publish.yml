@@ -1,0 +1,62 @@
+name: Publish site
+
+# Build the Quarto site and deploy it to GitHub Pages.
+# Requires: repository Settings → Pages → Source = "GitHub Actions".
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never run two deploys at once; let a newer push supersede an in-flight one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Quarto (pinned)
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.6.42"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # pyzotero/bibtexparser: the Zotero pre-render hook no-ops in CI (Zotero unreachable) and keeps
+      # the committed publication stubs. jupyter: needed to render the .ipynb posts (no kernel runs).
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+
+      # tools/build.sh cleans stray outputs and retries to work around Quarto's intermittent
+      # parallel-render safeMoveSync race; the pre-render tag validator fails the build on a bad tag.
+      - name: Render site
+        run: bash tools/build.sh
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,35 @@
+---
+title: "Effective model for nonlinear refraction and extinction coefficients in the presence of stimulated light scattering"
+author:
+  - "Anderson M. Amaral"
+  - "Albert S. Reyna"
+  - "Edilson L. Falcão-Filho"
+  - "Cid B. de Araújo"
+date: "2018-12-01"
+categories: ["nonlinear optics", "nonlinear scattering"]
+description: "J. Opt. Soc. Am. B 35, 2977–2985 (2018)"
+image: "thumbnail.jpg"
+doi: "10.1364/JOSAB.35.002977"
+venue: "J. Opt. Soc. Am. B"
+featured: false
+---
+
+<div class="paper-header">
+<p class="paper-authors">Anderson M. Amaral, Albert S. Reyna, Edilson L. Falcão-Filho, and Cid B. de Araújo</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1364/JOSAB.35.002977" target="_blank" rel="noopener">10.1364/JOSAB.35.002977</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1364/JOSAB.35.002977" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+We present in this paper a wave-coupled model (WCM) to describe the effective nonlinear (NL) optical response of transparent materials illuminated by strong light beams in conditions such that stimulated light scattering is relevant. At low intensities, the WCM indicates that the NL scattering behaves similarly to a third- and fifth-order polarization susceptibility. However, at sufficiently high intensities, NL light scattering will lead to highly nonperturbative effective NL refraction and NL absorption coefficients. This is an important remark, given that attempts to explain NL scattering contributions as a perturbative NL response from data obtained at low intensities will become discrepant from the data obtained at high intensities. As an application of the model, we show that the existing divergent interpretations of the carbon disulfide (CS2) NL response in the picosecond and femtosecond regimes by several authors are consistent with the WCM, which indicates a direction for future experiments that may clarify the present controversy.
+
+:::
+:::

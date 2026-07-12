@@ -1,0 +1,44 @@
+---
+title: "Research"
+subtitle: "Projects, and open positions for students."
+lang: en
+listing:
+  - id: projects
+    contents: projects/*/index.qmd
+    type: grid
+    grid-columns: 2
+    fields: [title, description, categories]
+    sort: "date desc"
+    categories: false
+  - id: open-positions
+    contents: proposals/*/index.qmd
+    include:
+      status: open
+    type: default
+    fields: [title, description]
+    sort: false
+page-layout: full
+toc: false
+---
+
+::: {.callout-note appearance="simple"}
+**Mockup / placeholder.** This section is a first-pass scaffold — the projects and
+positions below are sample entries to show the layout and will be replaced.
+:::
+
+Research in the group spans structured light and the orbital angular momentum of light,
+nonlinear light–matter interaction in complex media, and luminescent nanomaterials for
+sensing — together with the instrumentation that makes those experiments possible.
+
+## Projects
+
+::: {#projects}
+:::
+
+## Open positions
+
+Prospective students (undergraduate research, MSc, PhD) — the openings below are currently
+accepting candidates. Get in touch by [e-mail](../about.qmd#contact) with your CV and interests.
+
+::: {#open-positions}
+:::

@@ -1,0 +1,39 @@
+---
+title: "Observation and analysis of creation, decay, and regeneration of annular soliton clusters in a lossy cubic-quintic optical medium"
+author:
+  - "Albert S. Reyna"
+  - "Henrique T. M. C. M. Baltar"
+  - "Emeric Bergmann"
+  - "Anderson M. Amaral"
+  - "Edilson L. Falcão-Filho"
+  - "Pierre-Franıfmmode \\mboxç\\else ç\\fiois Brevet"
+  - "Boris A. Malomed"
+  - "Cid B. de Araújo"
+date: "2020-09-01"
+categories: ["nonlinear optics", "nonlinear scattering"]
+description: "Phys. Rev. A 102, 033523 (2020)"
+image: "thumbnail.jpg"
+doi: "10.1103/PhysRevA.102.033523"
+venue: "Phys. Rev. A"
+featured: false
+---
+
+<div class="paper-header">
+<p class="paper-authors">Albert S. Reyna, Henrique T. M. C. M. Baltar, Emeric Bergmann, Anderson M. Amaral, Edilson L. Falcão-Filho, Pierre-Franıfmmode \mboxç\else ç\fiois Brevet, Boris A. Malomed, and Cid B. de Araújo</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1103/PhysRevA.102.033523" target="_blank" rel="noopener">10.1103/PhysRevA.102.033523</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1103/PhysRevA.102.033523" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+We observe and analyze formation, decay, and subsequent regeneration of ring-shaped clusters of (2+1)-dimensional spatial solitons (filaments) in a medium with cubic-quintic (focusing-defocusing) self-interaction and strong dissipative nonlinearity. The cluster of filaments, which remains stable over $≈$ 17.5 Rayleigh lengths, is produced by the azimuthal modulational instability from a parent ring-shaped beam with embedded vorticity $l=1$. In the course of still longer propagation, the stability of the soliton cluster is lost under the action of nonlinear losses. The annular cluster is then spontaneously regenerated due to power transfer from the reservoir provided by the unsplit part of the parent vortex ring. Thus, a secondary interval of the robust propagation of the regenerated cluster is identified. The experiments use a laser beam (at wavelength 800 nm), built of pulses with temporal duration 150 fs, at the repetition rate of 1 kHz, propagating in a cell filled by liquid carbon disulfide. Numerical calculations, based on a modified nonlinear Schrödinger equation which includes the cubic-quintic refractive terms and nonlinear losses, provide results in close agreement with the experimental findings.
+
+:::
+:::

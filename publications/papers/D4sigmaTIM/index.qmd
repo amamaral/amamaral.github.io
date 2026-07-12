@@ -1,0 +1,35 @@
+---
+title: "D4$σ$ curves described analytically through propagation analysis of transverse irradiance moments"
+author:
+  - "Anderson M. Amaral"
+  - "Hans A. Mejía"
+  - "Edilson L. Falcão-Filho"
+  - "Cid B. de Araújo"
+date: "2016-01-01"
+categories: ["nonlinear optics"]
+description: "Opt. Lett. 41, 2081–2084 (2016)"
+image: "thumbnail.jpg"
+doi: "10.1364/OL.41.002081"
+venue: "Opt. Lett."
+featured: false
+---
+
+<div class="paper-header">
+<p class="paper-authors">Anderson M. Amaral, Hans A. Mejía, Edilson L. Falcão-Filho, and Cid B. de Araújo</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1364/OL.41.002081" target="_blank" rel="noopener">10.1364/OL.41.002081</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1364/OL.41.002081" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+The far-field changes in the beam width of an intense light beam propagating inside optical materials are investigated aiming the measurement of the nonlinear properties of the samples. The beam width is characterized in this Letter in terms of the transverse irradiance moments (TIMs) that allow an accurate description of the beam interaction and propagation. TIMs are rigorously related to the paraxial beam propagation parameters, and it is also possible to consider elliptical and astigmatic beams. Experimental data with very good signal-to-noise ratio were obtained for the reference materials carbon disulfide and fused quartz.
+
+:::
+:::

@@ -1,0 +1,42 @@
+---
+title: "Second harmonic scattering of redox exfoliated two-dimensional transition metal dichalcogenides"
+author:
+  - "Melissa Maldonado Cantillo"
+  - "Anderson M. Amaral"
+  - "Zacharie Behel"
+  - "Estelle Salmon"
+  - "Cid B. de Araújo"
+  - "Anderson S.L. Gomes"
+  - "Ali M. Jawaid"
+  - "Allyson J. Ritter"
+  - "Richard A. Vaia"
+  - "Christian Jonin"
+  - "Pierre-François Brevet"
+date: "2022-11-01"
+categories: ["nonlinear scattering", "second-harmonic generation"]
+description: "Optical Materials 133, 112780 (2022)"
+image: "thumbnail.jpg"
+doi: "10.1016/j.optmat.2022.112780"
+venue: "Optical Materials"
+featured: true
+---
+
+<div class="paper-header">
+<p class="paper-authors">Melissa Maldonado Cantillo, Anderson M. Amaral, Zacharie Behel, Estelle Salmon, Cid B. de Araújo, Anderson S.L. Gomes, Ali M. Jawaid, Allyson J. Ritter, Richard A. Vaia, Christian Jonin, and Pierre-François Brevet</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1016/j.optmat.2022.112780" target="_blank" rel="noopener">10.1016/j.optmat.2022.112780</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1016/j.optmat.2022.112780" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+We report the second harmonic scattering experiments from acetonitrile liquid suspensions of two-dimensional metal dichalcogenide nanoflakes,: the semiconducting MoS2 and WS2, the metallic NbS2, and the semi-metallic ZrTe2. Because the study is directly performed in the liquid phase, no symmetry breaking can be attributed to a supporting substrate as it is often the case in the investigation of the second harmonic generation efficiency for these materials. A comparative look of the origin of the nonlinear response using polarization analysis of the hyper Rayleigh scattering intensity is performed. Retardation is clearly exhibited by all nanoflakes considering their average dimensions but remains weak. This is attributed to the non-negligible role played by the nanoflake edges or the presence of surface absorbed polyoxometalates (POMs), in all cases.
+
+:::
+:::

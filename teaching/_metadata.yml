@@ -1,0 +1,5 @@
+# Teaching is Portuguese-language (site i18n split: science in EN, teaching in PT).
+lang: pt
+toc: true
+toc-title: "Nesta página"
+toc-depth: 3

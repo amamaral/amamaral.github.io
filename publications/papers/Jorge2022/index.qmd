@@ -1,0 +1,36 @@
+---
+title: "Observation and analysis of nonlinear scattering using the scattered-light imaging method"
+author:
+  - "Kelly C. Jorge"
+  - "Anderson M. Amaral"
+  - "Albert S. Reyna"
+  - "Leonardo de S. Menezes"
+  - "Cid B. de Araújo"
+date: "2022-06-01"
+categories: ["nonlinear optics", "nonlinear scattering"]
+description: "Physical Review A 105, 063520 (2022)"
+image: "thumbnail.jpg"
+doi: "10.1103/physreva.105.063520"
+venue: "Physical Review A"
+featured: true
+---
+
+<div class="paper-header">
+<p class="paper-authors">Kelly C. Jorge, Anderson M. Amaral, Albert S. Reyna, Leonardo de S. Menezes, and Cid B. de Araújo</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1103/physreva.105.063520" target="_blank" rel="noopener">10.1103/physreva.105.063520</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1103/physreva.105.063520" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+Optical phenomena like nonlinear absorption and nonlinear refraction are often determined through light transmittance techniques. However, in turbid or resonant media, scattering may also significantly attenuate the laser beam, such that absorptive losses may be overestimated. Thus, while transmittance techniques are suitable to determine the power extinction, it is often difficult to characterize the contribution of nonlinear scattering in a sample. In this work we applied the scattered-light imaging method to discriminate the nonlinear extinction due to nonlinear absorption and nonlinear scattering contributions in a turbid medium constituted of TiO2 nanoparticles suspended in acetone. The single-shot method collects an image of the beam transverse profile evolution along the propagation axis inside the sample. It was observed that while the results obtained by the transmittance technique indicate the extinction coefficient (including scattering and absorption contributions), the results obtained with the scattered-light imaging method discriminate the contribution of each phenomenon. Therefore, the results of both approaches are complementary and allow a more complete characterization of turbid media.
+
+:::
+:::

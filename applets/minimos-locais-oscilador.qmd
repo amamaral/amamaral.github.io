@@ -1,0 +1,34 @@
+---
+title: "Mínimos locais no ajuste por mínimos quadrados"
+description: "Por que o ajuste por mínimos quadrados pode cair em mínimos locais: superfície de χ²(ω,φ), trajetórias do otimizador e multistart — interativo."
+categories: [data analysis, signal processing]
+lang: pt
+page-layout: full
+---
+
+Ajustar $y(t) = A\,e^{-\gamma t}\cos(\omega t + \phi)$ por mínimos quadrados parece simples, mas a
+superfície de $\chi^2(\omega,\phi)$ tem muitos **mínimos locais**. Dependendo da condição inicial, o
+otimizador desce para o mínimo errado. Clique na figura para escolher um ponto de partida, ou use o
+*multistart* para lançar várias partidas de uma vez.
+
+```{=html}
+<iframe id="minimos-frame" src="minimos-locais-oscilador/index.html"
+        title="Mínimos locais no ajuste por mínimos quadrados" loading="lazy"
+        style="width:100%; height:1120px; border:1px solid rgba(127,127,127,.25); border-radius:10px;">
+</iframe>
+<script>
+window.addEventListener("message", function (e) {
+  if (e.data && e.data.type === "applet-height" && e.data.id === "minimos-locais-oscilador") {
+    var f = document.getElementById("minimos-frame");
+    if (f) f.style.height = (e.data.height + 8) + "px";
+  }
+});
+</script>
+```
+
+::: {.callout-tip collapse="true"}
+## Sobre este applet
+Componente React autocontido (o desenho é feito em `<canvas>`), compilado localmente com
+esbuild + Tailwind para arquivos estáticos e embutido via `iframe`. O código-fonte está em
+`applets/minimos-locais-oscilador/src/`.
+:::

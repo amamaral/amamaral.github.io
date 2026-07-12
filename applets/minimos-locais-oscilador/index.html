@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mínimos locais no ajuste por mínimos quadrados</title>
+  <link rel="stylesheet" href="dist/app.css" />
+  <!-- The app root uses `min-h-screen`; inside the iframe we want its natural height so the
+       parent page can size the frame to the content. -->
+  <style>
+    html, body { margin: 0; }
+    .min-h-screen { min-height: auto !important; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="dist/app.js"></script>
+  <!-- Report content height to the embedding page so the iframe can auto-size (no inner scroll). -->
+  <script>
+    function reportHeight() {
+      const h = document.documentElement.scrollHeight;
+      parent.postMessage({ type: "applet-height", id: "minimos-locais-oscilador", height: h }, "*");
+    }
+    window.addEventListener("load", reportHeight);
+    if (window.ResizeObserver) new ResizeObserver(reportHeight).observe(document.body);
+    setInterval(reportHeight, 1000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+---
+title: "A Coulomb-like Potential for Optical Vortices"
+author:
+  - "Anderson M. Amaral"
+  - "Edilson L. Falcão-Filho"
+  - "Cid B. de Araújo"
+date: "2015-01-01"
+categories: ["structured light"]
+description: "Frontiers in Optics 2015, FTh1C.3 (2015)"
+image: "thumbnail.jpg"
+doi: "10.1364/FIO.2015.FTh1C.3"
+venue: "Frontiers in Optics 2015"
+featured: false
+---
+
+<div class="paper-header">
+<p class="paper-authors">Anderson M. Amaral, Edilson L. Falcão-Filho, and Cid B. de Araújo</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1364/FIO.2015.FTh1C.3" target="_blank" rel="noopener">10.1364/FIO.2015.FTh1C.3</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1364/FIO.2015.FTh1C.3" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+Optical Vortices (OV) can be characterized by their Topological Charge (TC). It is shown in this work that a distribution of TC over the beam transverse plane gives rise to a Coulomb-like potential for OV. Pure multipoles and 2D distributions of TC are analyzed in theory and experiments.
+
+:::
+:::

@@ -1,0 +1,49 @@
+---
+title: "Ensino"
+subtitle: "Disciplinas, minicursos e materiais didáticos."
+lang: pt
+aliases:
+  - /teaching.html
+listing:
+  - id: featured-courses
+    contents:
+      - guia-basico-ava/index.qmd
+      - minicurso-arduino/index.qmd
+      - instrumentacao-fisica/index.qmd
+      - sensoriamento-remoto/index.qmd
+    type: default
+    image-align: left
+    image-height: "130px"
+    fields: [image, title, description]
+    sort: false
+  - id: past-courses
+    contents:
+      - fisica-1/index.qmd
+      - eronides-2019/index.qmd
+      - instrumentacao-2020/index.qmd
+      - sensoriamento-2020-1/index.qmd
+      - sensoriamento-verao-2019/index.qmd
+    type: default
+    image-align: left
+    image-height: "110px"
+    fields: [image, title, description]
+    sort: false
+page-layout: full
+toc: false
+---
+
+Materiais das disciplinas e minicursos que ministrei na UFPE — slides, roteiros de
+práticas, apostilas e links úteis. Os slides são apresentações que abrem no próprio
+navegador; use as setas do teclado (ou a barra de rolagem) para navegar.
+
+## Disciplinas e minicursos
+
+::: {#featured-courses}
+:::
+
+## Ofertas anteriores
+
+Materiais de ofertas passadas, mantidos aqui para referência.
+
+::: {#past-courses}
+:::

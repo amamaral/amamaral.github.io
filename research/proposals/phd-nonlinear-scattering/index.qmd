@@ -1,0 +1,21 @@
+---
+title: "PhD: nonlinear light scattering in complex media"
+description: "Model and measure effective nonlinear refraction and absorption when stimulated scattering is relevant. Level: PhD. Status: filled (kept as an example of a closed position)."
+date: "2023-08-01"
+categories: [nonlinear scattering, nonlinear optics]
+level: "PhD"
+status: filled
+author: "Anderson M. Amaral"
+---
+
+::: {.callout-note appearance="simple"}
+Sample opening (placeholder) — marked **filled** so it is excluded from the open-positions
+board above (demonstrating the `status: open` filter).
+:::
+
+**Level:** Doctorate (PhD) · **Status:** Filled
+
+## About
+
+Investigate how stimulated light scattering shapes the effective nonlinear optical response of
+turbid and resonant media, combining an effective model with careful measurements.

@@ -1,0 +1,22 @@
+---
+title: "Publications — list"
+toc: false
+listing:
+  id: papers-list
+  contents: papers/*/index.qmd
+  type: table
+  sort: "date desc"
+  date-format: "YYYY"
+  categories: true
+  fields: [date, title, author, description]
+  field-display-names:
+    description: "Venue"
+  page-size: 100
+  feed: false
+---
+
+Peer-reviewed journal articles.
+**View:** [Cards](index.qmd) · List · [Conference papers](conferences.qmd)
+
+::: {#papers-list}
+:::

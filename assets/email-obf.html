@@ -1,0 +1,30 @@
+<!-- Email anti-harvesting.
+     The address appears NOWHERE in the committed source, in _variables.yml, or in the shipped
+     HTML as a readable string. It is XOR-masked with a multi-byte key and base64-wrapped; the
+     browser reverses that at runtime and builds the mailto link. This defeats the usual
+     harvesters: regex for "@"/domain finds nothing, base64-decoding the blob yields bytes (not
+     text), and single-byte-XOR brute force fails against the multi-byte key. Opt in with
+     class="email-link" on an empty element; its fallback text shows only if JS is disabled. -->
+<script>
+(function () {
+  var K = "r4inb0w-Optics";                 // multi-byte mask key
+  var B = "E1oNCxBDGENhERkIERIedBwIElVZTz0="; // base64( email XOR K )
+  function decode() {
+    var raw = atob(B), out = "";
+    for (var i = 0; i < raw.length; i++) {
+      out += String.fromCharCode(raw.charCodeAt(i) ^ K.charCodeAt(i % K.length));
+    }
+    return out;
+  }
+  var nodes = document.querySelectorAll(".email-link");
+  if (!nodes.length) return;
+  var addr = decode();
+  nodes.forEach(function (el) {
+    var a = document.createElement("a");
+    a.href = "mailto:" + addr;
+    a.textContent = addr;
+    a.className = "email-addr";
+    el.replaceChildren(a);
+  });
+})();
+</script>

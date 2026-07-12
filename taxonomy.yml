@@ -1,0 +1,35 @@
+# Controlled tag vocabulary — the single source of truth for `categories:` across the whole site
+# (publications, blog posts, and later research projects/proposals). Discoverability comes from
+# tags that actually recur across content types, so keep this list small and curated.
+#
+# Rules enforced by tools/validate_taxonomy.py (a pre-render hook, fails the build on violations):
+#   * every `categories:` value must resolve to one of `tags` below;
+#   * matching is case-insensitive (so "Python" and "python" are the same tag);
+#   * an `aliases:` entry maps a synonym to its canonical tag instead of failing.
+# Canonical form is lowercase, matching the publication cards already in use.
+
+tags:
+  # Research areas (publications)
+  - nonlinear optics
+  - nonlinear scattering
+  - second-harmonic generation
+  - structured light
+  - rare-earth photonics
+  # Methods, tools & domains (blog, teaching, projects)
+  - instrumentation          # bridges publications <-> blog
+  - optics                   # bridges publications <-> blog
+  - electronics
+  - filters
+  - noise
+  - signal processing
+  - data analysis
+  - experimental physics
+  - python
+  - arduino
+  - kivy
+
+# Synonyms → canonical tag (case-insensitive keys). Extend sparingly.
+aliases:
+  photonics: rare-earth photonics
+  dsp: signal processing
+  signal filters: signal processing

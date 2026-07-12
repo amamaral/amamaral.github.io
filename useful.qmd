@@ -1,0 +1,13 @@
+---
+title: "Useful stuff"
+toc: false
+---
+
+A small collection of links, tools, and resources I find useful — for students in the
+group and for anyone working in an optics or instrumentation lab.
+
+::: {.callout-note appearance="simple"}
+This page is being rebuilt. The interactive calculators and lab tools that used to live
+in scattered places are moving to a dedicated **Applets** section (coming in a later
+migration phase). Suggestions are welcome — see the [contact details](about.html#contact).
+:::

@@ -1,0 +1,12 @@
+---
+title: "Page not found"
+pagetitle: "404 — Anderson M. Amaral"
+toc: false
+---
+
+The page you were looking for doesn't exist — it may have moved during the site rebuild.
+
+[Go to the home page](/){.btn .btn-primary} &nbsp; [About & CV](/about.html){.btn .btn-outline-secondary}
+
+If you followed a link to a paper or course page, try the [home page](/) or the
+[contact details](/about.html#contact).

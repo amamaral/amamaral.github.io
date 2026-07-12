@@ -1,0 +1,37 @@
+---
+title: "2D Thermal Maps Using Hyperspectral Scanning of Single Upconverting Microcrystals: Experimental Artifacts and Image Processing"
+author:
+  - "Allison R. Pessoa"
+  - "Jefferson A. O. Galindo"
+  - "York E. Serge-Correales"
+  - "Anderson M. Amaral"
+  - "Sidney J. L. Ribeiro"
+  - "Leonardo de S. Menezes"
+date: "2022-08-01"
+categories: ["rare-earth photonics"]
+description: "ACS Applied Materials & Interfaces 14, 38311–38319 (2022)"
+image: "thumbnail.jpg"
+doi: "10.1021/acsami.2c08709"
+venue: "ACS Applied Materials & Interfaces"
+featured: true
+---
+
+<div class="paper-header">
+<p class="paper-authors">Allison R. Pessoa, Jefferson A. O. Galindo, York E. Serge-Correales, Anderson M. Amaral, Sidney J. L. Ribeiro, and Leonardo de S. Menezes</p>
+<p class="paper-doi">DOI: <a href="https://doi.org/10.1021/acsami.2c08709" target="_blank" rel="noopener">10.1021/acsami.2c08709</a></p>
+<a class="btn btn-primary paper-cta" href="https://doi.org/10.1021/acsami.2c08709" target="_blank" rel="noopener">Read from publisher <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+Whereas lanthanide-based upconverting particles are promising candidates for several micro- and nanothermometry applications, understanding spatially varying effects related to their internal dynamics and interactions with the environment near the surface remains challenging. To separate the bulk from the surface response, this work proposes and performs hyperspectral sample-scanning experiments to obtain spatially resolved thermometric measurements on single microparticles of NaYF4: Yb3+,Er3+. Our results showed that the particle's thermometric response depends on the excitation laser incidence position, which may directly affect the temperature readout. Furthermore, it was noticed that even minor temperature changes (<1 K) caused by room temperature variations at the spectrometer CCD sensor used to record the luminescence signal may significantly modify the measurements. This work also provides some suggestions for building 2D thermal maps that shall be helpful for understanding surface-related effects in micro- and nanothermometers using hyperspectral techniques. Therefore, the results presented herein may impact applications of lanthanide-based nanothermometers, as in the understanding of energy-transfer processes inside systems such as nanoelectronic devices or living cells.
+
+:::
+:::

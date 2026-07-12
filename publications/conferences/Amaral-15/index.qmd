@@ -1,0 +1,31 @@
+---
+title: "Orbital angular momentum and topological charge in shaped optical vortex beams"
+author:
+  - "Anderson M. Amaral"
+  - "Edilson L. Falcão-Filho"
+  - "Cid B. de Araújo"
+date: "2015-01-01"
+description: "2015 European Conference on Lasers and Electro-Optics - European Quantum Electronics Conference, CH_2_2 (2015)"
+image: "thumbnail.jpg"
+venue: "2015 European Conference on Lasers and Electro-Optics - European Quantum Electronics Conference"
+featured: false
+---
+
+<div class="paper-header">
+<p class="paper-authors">Anderson M. Amaral, Edilson L. Falcão-Filho, and Cid B. de Araújo</p>
+<a class="btn btn-primary paper-cta" href="http://www.osapublishing.org/abstract.cfm?URI=CLEO_Europe-2015-CH_2_2" target="_blank" rel="noopener">View source <span aria-hidden="true">→</span></a>
+</div>
+
+::: {.grid .paper-layout}
+::: {.g-col-12 .g-col-md-4 .paper-aside}
+<img src="thumbnail.jpg" alt="Graphical abstract" class="paper-figure-img" />
+<figcaption class="paper-figcaption">Graphical abstract</figcaption>
+:::
+::: {.g-col-12 .g-col-md-8 .paper-main}
+
+## Abstract
+
+*No abstract available.*
+
+:::
+:::

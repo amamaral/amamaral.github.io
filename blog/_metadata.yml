@@ -1,0 +1,14 @@
+# Defaults for every post under blog/. Local execution is frozen (freeze: auto) so CI renders
+# stored outputs without a Python/lab stack; the current static posts have no executable chunks,
+# and notebooks render their saved outputs (execute is disabled per-notebook).
+freeze: auto
+
+# Post chrome
+toc: true
+toc-depth: 3
+toc-title: "Contents"
+code-copy: true
+code-tools: false
+code-overflow: wrap
+lang: en
+categories-title: "Tags"

@@ -1,0 +1,53 @@
+---
+title: "About"
+subtitle: "Anderson Monteiro Amaral"
+toc: true
+toc-title: "On this page"
+---
+
+I am a physicist at the **{{< var institution >}}**, working on nonlinear and quantum
+optics, structured light, and nanophotonics. My research spans the fundamentals and
+applications of the orbital angular momentum of light, nonlinear light–matter interaction
+in complex media, and luminescent nanomaterials — together with the instrumentation and
+measurement methods that make those experiments possible.
+
+For a short CV see my [Lattes profile]({{< var lattes >}}).
+
+## Contact {#contact}
+
+::: {.social-links}
+[[]{.ai .ai-orcid} ORCID]({{< var orcid_url >}})
+[[]{.ai .ai-google-scholar} Google Scholar]({{< var scholar >}})
+[[]{.ai .ai-researchgate} ResearchGate]({{< var researchgate >}})
+[[]{.ai .ai-lattes} Lattes CV]({{< var lattes >}})
+:::
+
+**Email:** [enable JavaScript to view]{.email-link}<br>
+**Address:** {{< var address >}}
+
+## Academic background {#background}
+
+<div class="cv-entry"><div class="period">2012 – 2016</div><div class="cv-body"><div class="title">Ph.D. in Physics · Universidade Federal de Pernambuco (UFPE), Recife, Brazil</div>Thesis: <em>Transverse optical phenomena with Gaussian beams and optical vortices</em>. Advisor: Cid B. de Araújo · Co-advisor: Edilson L. Falcão-Filho. Scholarship: CNPq.</div></div>
+
+<div class="cv-entry"><div class="period">2010 – 2012</div><div class="cv-body"><div class="title">M.Sc. in Physics · Universidade Federal de Pernambuco (UFPE), Recife, Brazil</div>Dissertation: <em>Plasmonic nanostructures for nonlinear optics applications</em> (in Portuguese). Advisor: Cid B. de Araújo · Co-advisor: Edilson L. Falcão-Filho. Scholarship: CNPq.</div></div>
+
+<div class="cv-entry"><div class="period">2006 – 2010</div><div class="cv-body"><div class="title">B.Sc. in Physics · Universidade de Brasília (UnB), Brasília, Brazil</div>Advisor: Sebastião William da Silva. Scholarship: CNPq.</div></div>
+
+## Scientific interests {#interests}
+
+**Angular momentum of light and optical vortices.**
+Light can carry orbital angular momentum. When this momentum circulates around a point,
+the beam hosts an optical vortex. I study how to characterize and shape such beams —
+including vortices with arbitrary, non-cylindrical geometries — with applications from
+optical tweezers to plasmonics.
+
+**Nonlinear optics.**
+For sufficiently intense light, a material's optical response is no longer proportional to
+the input, and a rich variety of phenomena appear. I work on nonlinear refraction,
+absorption, and scattering — and on methods to measure them reliably in turbid and
+resonant media.
+
+**Nanophotonics & plasmonics.**
+Metallic nanostructures can confine and enhance optical fields, and luminescent
+rare-earth nanomaterials enable sensing and nanothermometry. I study these systems both
+for nonlinear optics and for practical measurement applications.

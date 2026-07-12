@@ -1,0 +1,22 @@
+---
+title: "Minicurso de Arduino"
+description: "Introdução prática ao Arduino e à eletrônica digital para quem está começando na pesquisa experimental."
+image: "thumbnail.png"
+date: "2019"
+lang: pt
+author: "Anderson M. Amaral"
+aliases:
+  - /teaching/minicurso_arduino.html
+---
+A plataforma [arduino](arduino.cc) torna a eletrônica digital bastante acessível. O minicurso abaixo foi
+preparado pensando em estudantes (inclusive no início da graduação) que possuam interesse em pesquisas experimentais, mas com pouca ou nenhuma experiência em eletrônica e programação.
+
+**Atenção**: vários dos slides abaixo não cabem inteiramente na tela, e é necessário estar atento à barra de rolagem vertical.
+
+- [1 - Introdução](1-introducao.html)
+- [2 - Programação em linguagem C - parte I](2-programacao.html)
+- [3 - Programação em linguagem C - parte II](3-programacao2.html)
+- [4 - Entrada e saída de sinais analógicos](4-IO_analog.html)
+- [5 - Comunicação e controle](5-comunicacao_controle.html)
+- [6 - Motores](6-motores_servo_passo.html)
+- [7 - Circuito RC](7-Circuito_RC.html)
