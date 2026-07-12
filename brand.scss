@@ -22,6 +22,24 @@ h1, h2, h3 { letter-spacing: -0.015em; }
 a { text-decoration: none; }
 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--brand-accent); }
 
+// Navbar social tools — render the correct Academicons glyphs (ORCID, Scholar, ResearchGate,
+// Lattes), matching the About page. Quarto's navbar `tools` only take Bootstrap icons, so we swap
+// each icon's ::before to the Academicons font + codepoint, keyed by href. Academicons is loaded
+// site-wide via assets/head-extra.html. Scoped to these four links so the search/theme-toggle
+// icons are untouched.
+.quarto-navigation-tool[href*="orcid.org"] i::before,
+.quarto-navigation-tool[href*="scholar.google"] i::before,
+.quarto-navigation-tool[href*="researchgate"] i::before,
+.quarto-navigation-tool[href*="lattes.cnpq"] i::before {
+  font-family: "Academicons" !important;
+  font-weight: normal;
+  font-size: 1.15rem;
+}
+.quarto-navigation-tool[href*="orcid.org"] i::before      { content: "\e9d9" !important; }
+.quarto-navigation-tool[href*="scholar.google"] i::before { content: "\e9d4" !important; }
+.quarto-navigation-tool[href*="researchgate"] i::before   { content: "\e95e" !important; }
+.quarto-navigation-tool[href*="lattes.cnpq"] i::before    { content: "\e9b3" !important; }
+
 // Navbar — force identical metrics in both light/dark bases (cosmo 0.5rem vs darkly 1rem)
 .navbar { --bs-navbar-padding-y: 0.6rem; min-height: 58px; border-bottom: 3px solid var(--brand-accent); }
 .navbar-brand { font-weight: 800; letter-spacing: -0.02em; }

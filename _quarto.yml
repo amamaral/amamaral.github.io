@@ -90,13 +90,21 @@ website:
         text: About
       - href: useful.qmd
         text: Useful
+    # The Bootstrap `icon` is only a Quarto-required placeholder; brand.scss overrides each of
+    # these (by href) to render the correct Academicons glyph, matching the About page.
     tools:
-      - icon: mortarboard
-        text: Google Scholar
-        href: "https://scholar.google.com.br/citations?hl=pt-BR&user=eEP-tGAAAAAJ"
       - icon: person-badge
         text: ORCID
         href: "https://orcid.org/0000-0001-5706-9744"
+      - icon: mortarboard
+        text: Google Scholar
+        href: "https://scholar.google.com.br/citations?hl=pt-BR&user=eEP-tGAAAAAJ"
+      - icon: journal-text
+        text: ResearchGate
+        href: "https://www.researchgate.net/profile/Anderson_Amaral"
+      - icon: file-person
+        text: Lattes
+        href: "http://lattes.cnpq.br/1832322110328811"
   page-footer:
     border: true
     left: "© 2016–2026 Anderson M. Amaral"
